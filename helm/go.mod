@@ -5,7 +5,7 @@ go 1.26.0
 replace github.com/apple/pkl-readers/shared/go => ../shared/go
 
 require (
-	github.com/apple/pkl-go v0.14.0
+	github.com/apple/pkl-go v0.15.0
 	github.com/apple/pkl-readers/shared/go v0.0.0-00010101000000-000000000000
 	helm.sh/helm/v4 v4.3.0
 )
